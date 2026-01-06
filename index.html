@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="quiz-wrapper">
+        <h1 class="title">Simple Quiz Game</h1>
+
+        <div id="quiz" class="quiz-card">
+            <div id="progress" class="progress">Question <span id="current">1</span> / <span id="total">5</span></div>
+
+            <div id="question" class="question">Question text</div>
+
+            <div id="choices" class="choices">
+                <!-- Choices inserted here -->
+            </div>
+
+            <div class="controls">
+                <button id="nextBtn" class="btn" disabled>Next</button>
+                <button id="restartBtn" class="btn btn-secondary" style="display:none">Restart</button>
+            </div>
+        </div>
+
+        <div id="result" class="result-card" style="display:none">
+            <h2>Your Score</h2>
+            <p id="scoreText">You scored 0 / 5</p>
+            <button id="retryBtn" class="btn">Play again</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
